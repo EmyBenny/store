@@ -1,0 +1,6 @@
+{
+  "name": "StorePilot",
+  "description": "Everything your business needs to sell online. Multi-tenant e-commerce and business management SaaS by Benny Digital Access.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

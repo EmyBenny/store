@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Next.js build output
+.next/
+out/
+build/
+next-env.d.ts
+
+# Environment secrets — NEVER commit real values
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Logs and caches
+*.log
+npm-debug.log*
+.eslintcache
+*.tsbuildinfo
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Supabase local temp state
+supabase/.branches/
+supabase/.temp/
+
+# Vercel local link metadata
+.vercel/
